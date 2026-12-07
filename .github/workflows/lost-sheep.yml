@@ -1,0 +1,42 @@
+name: The Lost Sheep
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/generate.mjs'
+      - '.github/workflows/lost-sheep.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lost-sheep
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Test renderer
+        run: node scripts/generate.mjs --test
+      - name: Render contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/generate.mjs
+      - name: Publish updated SVGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/lost-sheep-light.svg assets/lost-sheep-dark.svg
+          if git diff --cached --quiet; then
+            echo "Calendar unchanged."
+            exit 0
+          fi
+          git commit -m "chore: update contribution animation"
+          git push
