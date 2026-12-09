@@ -1,4 +1,4 @@
-## Hi there 👋
+# CURRICULUM.md
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/lost-sheep-dark.svg">
