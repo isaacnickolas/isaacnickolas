@@ -8,3 +8,7 @@
   <em>Until He finds it.</em><br>
   <sub>Luke 15:4</sub>
 </p>
+
+## Hi, I'm Nick
+
+AI Engineer. AI agents, agent harnesses, RAG, MCP, LLM tooling, Postgrad and Generative AI Engineering. Rust, TypeScript, React, Next.js, Solidjs.
