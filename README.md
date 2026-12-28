@@ -11,4 +11,4 @@
 
 ## Hi, I'm Nick
 
-AI Engineer. AI agents, agent harnesses, RAG, MCP, LLM tooling, Postgrad and Generative AI Engineering. Rust, TypeScript, React, Next.js, Solidjs.
+AI Engineer. AI agents, agent harnesses, RAG, MCP, LLM tooling, Postgrad and Generative AI Engineering. Rust, TypeScript, React, Next.js.
