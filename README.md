@@ -11,4 +11,4 @@
 
 ## Hi, I'm Nick
 
-Sr. Full-Stack Design Engineer. AI agents, harness engineering, RAG, MCP, LLM tooling, Postgrad and Generative AI Engineering. Rust, TypeScript, React, Next.js.
+Human Intelligence. Harness engineering, RAG, MCP, LLM tooling, Postgrad and Generative AI Engineering. Rust, TypeScript, React, Next.js.
